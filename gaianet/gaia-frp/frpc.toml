@@ -1,0 +1,10 @@
+serverAddr = "gaia.domains"
+serverPort = 7000
+metadatas.deviceId = "device-73b11a9c7ebf65dadacc2c80"
+
+[[proxies]]
+name = "0x6c342dd34df731e88d699c5d459a82918850db82.gaia.domains"
+type = "http"
+localPort = 8080
+#remotePort = 80
+subdomain = "0x6c342dd34df731e88d699c5d459a82918850db82"
